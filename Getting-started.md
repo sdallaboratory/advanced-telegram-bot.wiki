@@ -21,8 +21,8 @@ To use _MongoDB_ as a storage you have to provide its data for authorization to 
 - `db_password` (database user's password);
 - `db_name` (database name).
 
-##### Local Storage (_JSON_s)
-To use local storage based on _JSON_s you have to provide the folder path in parameter:
+##### Local Storage (JSONs)
+To use local storage based on JSONs you have to provide the folder path in parameter:
 - `storage_folder`.
 
 So final initialization would look like this:
