@@ -1,7 +1,7 @@
 ## Importing
 To use the library firstly you need to import it:
 ```python
-from advanced-telegram-bot import TelegramBot
+from advancedbot import TelegramBot
 ```
 
 ## Bot class initializing
